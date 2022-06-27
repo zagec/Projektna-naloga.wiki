@@ -1,1 +1,1 @@
-Welcome to the Projektna-naloga wiki!
+Dobrodošli na Restavrantk-Wiki
