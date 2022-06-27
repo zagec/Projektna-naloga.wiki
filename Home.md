@@ -8,5 +8,5 @@ V njej so opisana navodila za namestitev, specifikacije ter funkcionalnosti in s
 # Avtorji projekta  
 [Žiga Hace](https://github.com/zagec/) - vodja, programer  
 [Vid Beranič](https://github.com/) - član, programer  
-[Urška Dobnik](https://github.com/) - član, programer  
+[Urška Dobnik](https://github.com/Modeus900) - član, programer  
 prof. dr. Kokol Peter - mentor
