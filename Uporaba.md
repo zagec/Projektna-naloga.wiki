@@ -1,0 +1,1 @@
+## Uporabnik želi poiskatu restavracije v bližini 300 metrov
