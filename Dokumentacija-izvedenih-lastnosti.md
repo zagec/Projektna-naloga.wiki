@@ -1,7 +1,7 @@
-# Prevajanje programskih jezikov
+## Prevajanje programskih jezikov
 
-# Principi programskih jezikov
+## Principi programskih jezikov
 
-# Sistemska administracija
+## Sistemska administracija
 
-# Spletno programiranje
+## Spletno programiranje
