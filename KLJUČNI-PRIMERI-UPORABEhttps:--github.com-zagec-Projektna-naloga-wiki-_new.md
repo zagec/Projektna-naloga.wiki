@@ -19,7 +19,7 @@ Izberite restavracijo katero si želite bolj podrobno ogledati. Prikazali se bod
 
 Tukaj bo videl ocene drugih uporabnikov za izbrano restavracijo, ter če je prijavljen lahko odda svojo z izbiro 1 do 5 zvezdic.
 
-## Uporabnik želi najti restavracije, ki nudijo določeno jed
+## 4. Uporabnik želi najti restavracije, ki nudijo določeno jed
 Če želi uporabnik izbirati med restavracijami, ki nudijo določen tip jedi lahko to stori tako, da na stranskem meniju, ki se prikaže, ko kazalec približamo dovolj blizu.
 
 ![Inked3cb11d2ca861a890c257404d33a27a7b_LI](https://user-images.githubusercontent.com/78912036/176005259-766c4cf4-8b14-446b-82d0-5a31ccfd534d.jpg)
@@ -28,5 +28,9 @@ Skrit stranski meni
 Na meniju je druga opcija "Išči po vrsti hrane". Prikaže se več vrst hrane izmed katerih lahko uporabnik izbere željenega, nato pa se prikažejo restavracije, ki imajo to hrano na meniju.
 
 
-## Uporabnik želi poiskatu restavracije v bližini 300 metrov
+## 5. Uporabnik želi poiskati restavracije v bližini 300 metrov
+Uporabniki kdaj želijo na hrano čim bližje. Če želijo filtrirat restavracije glede na njihovo oddaljenosti od uporabnika lahko to storijo. Na domači strani na stranskem meniju izberejo prvo opcijo "Najdi restaracije v bližini".
 
+![ec61aef238de226dac0cef535470ed03](https://user-images.githubusercontent.com/78912036/176007289-2eb009d4-fb7b-451b-9e6b-61b10e5e0d7b.png)
+
+Primarno je nastavljen radius na 200 metrov, vendar če uporabnik želi večji ali manjši radius lahko to spremeni s klikom na ikonico pisala in ob vpisu željenih metrov stisne zeleno kljukico.
