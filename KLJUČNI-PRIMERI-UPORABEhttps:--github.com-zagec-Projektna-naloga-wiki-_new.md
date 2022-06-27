@@ -20,6 +20,13 @@ Izberite restavracijo katero si želite bolj podrobno ogledati. Prikazali se bod
 Tukaj bo videl ocene drugih uporabnikov za izbrano restavracijo, ter če je prijavljen lahko odda svojo z izbiro 1 do 5 zvezdic.
 
 ## Uporabnik želi najti restavracije, ki nudijo določeno jed
+Če želi uporabnik izbirati med restavracijami, ki nudijo določen tip jedi lahko to stori tako, da na stranskem meniju, ki se prikaže, ko kazalec približamo dovolj blizu.
+
+![Inked3cb11d2ca861a890c257404d33a27a7b_LI](https://user-images.githubusercontent.com/78912036/176005259-766c4cf4-8b14-446b-82d0-5a31ccfd534d.jpg)
+Skrit stranski meni
+
+Na meniju je druga opcija "Išči po vrsti hrane". Prikaže se več vrst hrane izmed katerih lahko uporabnik izbere željenega, nato pa se prikažejo restavracije, ki imajo to hrano na meniju.
+
 
 ## Uporabnik želi poiskatu restavracije v bližini 300 metrov
 
