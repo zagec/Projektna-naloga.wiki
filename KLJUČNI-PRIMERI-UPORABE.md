@@ -1,7 +1,7 @@
-## Registracija uporabnika
-### problem
+## 1. Registracija uporabnika
+### 1.1 problem
 Uporabnik želi registrirat račun na naši spletni strani, da lahko zbira točke, dobi novice o restavracijah ... 
-### postopek
+### 1.2 postopek 
 Na domači strani stisnite na gumb "registracija"
 ![0D16C16A-1EF2-49EA-A722-1E744E75F3CA](https://user-images.githubusercontent.com/78912036/176000968-8c3da38a-565d-4648-83af-7c49146aea67.jpg)
 
