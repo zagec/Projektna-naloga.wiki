@@ -8,7 +8,11 @@ Izberite si uporabniško ime, vnesite svojo e-pošto ter izberite geslo. Ob klik
 
 Zdaj je račun ustvarjen vendar še ni aktiviran, pojdite na svoj e-poštni naslov (katerega ste uporabili za prijavo), kamor smo vam poslali potrditveni mail, kliknite na gumb "stisni me", da potrdite vaš račun.
 
-## Prijava uporabnika
+## 2. Ogled in oddajanje ocene restavraciji
+Izberite restavracijo katero si želite bolj podrobno ogledati. Prikazali se bodo podatki o restavraciji, ter meni na desni strani. Uporabnik nato lahko klikne na naslov "mnenja", zraven napisa "meni".
+![Inkeddfbba65bc3fb475f34fc3e1c32ba2d87_LI](https://user-images.githubusercontent.com/78912036/176003639-23a56326-801a-44f8-a092-81c0f3bb6372.jpg)
+
+Tukaj bo videl ocene drugih uporabnikov za izbrano restavracijo, ter če je prijavljen lahko odda svojo z izbiro 1 do 5 zvezdic.
 
 ## Iskanje med restavracijami
 
