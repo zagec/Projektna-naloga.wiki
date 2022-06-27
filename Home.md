@@ -1,4 +1,6 @@
 Dobrodošli na Restavrantko-Wiki
 
 
-Podtki s katerimi bo operiral nas digitalni dvojcek bodo pridobljeni s spletne strani podatki.gov.si,studentska-prehrana.si in osredotočili se bomo bolj podrobno na spletna storitev, ki da uporabniku vedeti npr restavracije ki so na voljo(pove ali je mozen študenski bon, lokacijo, delovni čas, kdaj je velika gneča...., ter pod do restavracije). Kot dodatne funkcionalnosti pri nasi aplikaiciji bi implementirali se: ponujanje popustov v primeru da uporabniki uporabljajo naso aplikacijo za iskanje restavracij/ v naslednjem semestru ce uporabljajo kriptovalute in placujejo preko nase aplikacije, uporabniki lahko ocenjujejo in komentirajo restavracije, aplikacija bo stela korake in imela ra;unalo porabljenih kalorij ter glede na dnevno vneseno kvoto za kalorije predlagala naslednji obrok, popusti ob veckratnem obisku restavracij.
+# Dokumentacija
+V dokumentaciji je opisana rešitev, ki je nastal v okviru projektnega dela.
+V njej so opisana navodila za namestitev, specifikacije ter funkcionalnosti in sistemske zahteve. 
