@@ -3,7 +3,7 @@
 
 
 # Spletna Storitev
-Namestimo NodeJS(https://nodejs.org/en/download/)
+Namestimo [NodeJS](https://nodejs.org/en/download/)
 
 
 Najprej prenesemo repozitorij in se premaknemo v mapo.
